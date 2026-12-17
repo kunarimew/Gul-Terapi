@@ -1,0 +1,33 @@
+# Gül Terapi ve Masaj Salonu
+# Arama motorları ve yapay zekâ aramaları (Google, ChatGPT, Claude, Perplexity) siteyi okuyabilir.
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://gulterapi.com.tr/sitemap.xml
