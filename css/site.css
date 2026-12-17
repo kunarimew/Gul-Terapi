@@ -146,7 +146,6 @@ html { scrollbar-color: var(--erik) var(--gece); }
 .hero-facts div:last-child { grid-column: 1 / -1; }
 .hero-facts dt { font-size: .82rem; color: var(--ay-soluk); margin-bottom: 4px; }
 .hero-facts dd { margin: 0; font: 500 1rem/1.4 var(--sans); }
-.hero-facts div:first-child dd { white-space: nowrap; }
 .hero-facts a { text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
 .hero-facts a:hover { color: var(--altin-acik); }
 .stars { width: 82px; height: 15px; color: var(--altin); flex: none; }

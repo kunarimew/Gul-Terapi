@@ -20,7 +20,7 @@ One-page site for Gül Terapi ve Masaj Salonu. Success = WhatsApp/phone taps, an
 
 ## Positioning
 
-A small, women-run salon on the 5th floor of Keleşler İş Hanı in central Ereğli; rose/lotus brand; four massages (klasik, mix, soft, aromaterapi); open every day 10:00–22:00 by appointment; Google 5.0 with 8 reviews.
+A small, women-run salon on the 5th floor of Keleşler İş Hanı in central Ereğli; rose/lotus brand; four massages (klasik, mix, soft, aromaterapi); open every day from 12:00 by appointment, last session 22:00; Google 5.0 with 8 reviews.
 
 ## Capabilities and Constraints
 

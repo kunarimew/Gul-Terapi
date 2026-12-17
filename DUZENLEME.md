@@ -17,7 +17,7 @@ Site derleme gerektirmeyen düz HTML/CSS/JS'tir. Klasörün içeriğini herhangi
 | Ne değişecek | Nerede |
 |---|---|
 | Telefon / WhatsApp numarası | `index.html` içinde `905352516467` ve `0535 251 64 67` geçen her yer (Bul ve değiştir) + `gizlilik.html` + `llms.txt` |
-| Çalışma saatleri | `index.html`: "10:00–22:00" geçen yerler **ve** üstteki JSON-LD'de `openingHoursSpecification` + SSS'deki cevap |
+| Çalışma saatleri | `index.html`: "12:00" ve "Son seans 22:00" geçen yerler **ve** üstteki JSON-LD'de `openingHoursSpecification` + SSS'deki cevap |
 | Masaj açıklamaları | `index.html` içinde "MASAJLAR" bölümü **ve** JSON-LD'deki `hasOfferCatalog` |
 | Sık sorulan sorular | `index.html` içinde "SIK SORULANLAR" bölümü **ve** JSON-LD'deki `FAQPage`. İkisi aynı olmalı. |
 | Renkler, fontlar | `css/site.css` dosyasının başındaki `:root` bölümü |
