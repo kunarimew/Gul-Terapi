@@ -4,7 +4,9 @@ Site derleme gerektirmeyen düz HTML/CSS/JS'tir. Klasörün içeriğini herhangi
 
 ## Yayına almadan önce yapılacaklar
 
-1. **Alan adı:** Site `https://gulterapi.com.tr` varsayılarak hazırlandı. Alan adı farklıysa şu dosyalarda "Bul ve değiştir" yapın: `index.html`, `gizlilik.html`, `sitemap.xml`, `robots.txt`, `llms.txt`.
+1. **Yayın adresi:** Site şu an GitHub Pages'te yayında: `https://kunarimew.github.io/Gul-Terapi/` (depo `kunarimew/Gul-Terapi`, `main` dalı; depoya her push birkaç dakika içinde siteye yansır). Sayfalar göreli yol kullanır, `404.html` ise `/Gul-Terapi/` önekli tam yol kullanır.
+   - **Alan adı alınırsa:** Şu dosyalarda `https://kunarimew.github.io/Gul-Terapi/` yerine yeni adresi yazın: `index.html`, `gizlilik.html`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`. `404.html` içindeki `/Gul-Terapi/` öneklerini `/` yapın. GitHub'da Settings > Pages > Custom domain alanına adresi girin.
+   - Pages adresi bir alt klasör olduğu için `robots.txt` arama motorlarınca okunmaz; site haritasını Search Console'a elle gönderin.
 2. **Google Analytics:** `js/analytics.js` dosyasının en üstündeki `G-XXXXXXXXXX` yerine Ölçüm Kimliğini yazın. Kimlik yazılmadan Analytics ve çerez kutusu hiç görünmez.
    - Analytics yalnızca ziyaretçi çerez kutusunda "Kabul et" derse yüklenir (KVKK).
    - Ölçülen tıklamalar: `whatsapp_click`, `phone_click`, `instagram_click`, `directions_click`, `maps_click`, `map_open`. Analytics > Yönetici > Etkinlikler bölümünde `whatsapp_click` ve `phone_click` olaylarını **Önemli etkinlik** olarak işaretleyin.

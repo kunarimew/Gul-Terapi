@@ -48,4 +48,4 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://gulterapi.com.tr/sitemap.xml
+Sitemap: https://kunarimew.github.io/Gul-Terapi/sitemap.xml
