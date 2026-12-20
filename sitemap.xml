@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gulterapi.com.tr/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://gulterapi.com.tr/img/og-gul-terapi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gulterapi.com.tr/img/salon/bekleme-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://gulterapi.com.tr/img/salon/masaj-odasi-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://gulterapi.com.tr/img/salon/logo-duvar-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://gulterapi.com.tr/img/salon/masa-gul-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://gulterapi.com.tr/img/salon/mumlar-900.webp</image:loc></image:image>
+    <image:image><image:loc>https://gulterapi.com.tr/img/salon/sirt-masaji-900.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gulterapi.com.tr/gizlilik.html</loc>

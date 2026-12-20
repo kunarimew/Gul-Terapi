@@ -75,6 +75,13 @@
         "https://gulterapi.com.tr/img/salon/masa-gul-900.webp"
       ],
       "telephone": "+90-535-251-64-67",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+90-535-251-64-67",
+        "contactType": "reservations",
+        "availableLanguage": "Turkish"
+      },
+      "knowsLanguage": "tr",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Müftü Mah. Meydan Başı Cad. Keleşler İş Hanı No: 54, Kat: 5",
@@ -85,7 +92,10 @@
       },
       "geo": { "@type": "GeoCoordinates", "latitude": 41.2768275, "longitude": 31.4249639 },
       "hasMap": "https://maps.google.com/?cid=4213881114072122059",
-      "areaServed": { "@type": "City", "name": "Karadeniz Ereğli" },
+      "areaServed": [
+        { "@type": "City", "name": "Karadeniz Ereğli" },
+        { "@type": "AdministrativeArea", "name": "Zonguldak" }
+      ],
       "openingHoursSpecification": [{
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -100,17 +110,21 @@
       ],
       "potentialAction": {
         "@type": "ReserveAction",
-        "target": "https://wa.me/905352516467",
-        "name": "WhatsApp ile randevu al"
+        "name": "WhatsApp ile randevu al",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://wa.me/905352516467",
+          "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+        }
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Masaj hizmetleri",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://gulterapi.com.tr/#klasik-masaj", "name": "Klasik masaj", "description": "Orta basınçla, uzun ve ritmik hareketlerle yapılan, günün yorgunluğunu atmaya yönelik tüm vücut masajı." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://gulterapi.com.tr/#mix-masaj", "name": "Mix masaj", "description": "Klasik, soft ve aromaterapi tekniklerinin o günkü ihtiyaca göre birlikte uygulandığı masaj." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://gulterapi.com.tr/#soft-masaj", "name": "Soft masaj", "description": "Hafif tempolu ve yumuşak dokunuşlarla yapılan, derin basınç istemeyenler için sakin masaj." } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://gulterapi.com.tr/#aromaterapi-masaji", "name": "Aromaterapi masajı", "description": "Bitkisel esansiyel yağlarla yapılan, kokusuyla da rahatlatan masaj." } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://gulterapi.com.tr/#klasik-masaj", "name": "Klasik masaj", "serviceType": "Masaj", "provider": { "@id": "https://gulterapi.com.tr/#isletme" }, "areaServed": "Karadeniz Ereğli", "description": "Orta basınçla, uzun ve ritmik hareketlerle yapılan, günün yorgunluğunu atmaya yönelik tüm vücut masajı." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://gulterapi.com.tr/#mix-masaj", "name": "Mix masaj", "serviceType": "Masaj", "provider": { "@id": "https://gulterapi.com.tr/#isletme" }, "areaServed": "Karadeniz Ereğli", "description": "Klasik, soft ve aromaterapi tekniklerinin o günkü ihtiyaca göre birlikte uygulandığı masaj." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://gulterapi.com.tr/#soft-masaj", "name": "Soft masaj", "serviceType": "Masaj", "provider": { "@id": "https://gulterapi.com.tr/#isletme" }, "areaServed": "Karadeniz Ereğli", "description": "Hafif tempolu ve yumuşak dokunuşlarla yapılan, derin basınç istemeyenler için sakin masaj." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "@id": "https://gulterapi.com.tr/#aromaterapi-masaji", "name": "Aromaterapi masajı", "serviceType": "Masaj", "provider": { "@id": "https://gulterapi.com.tr/#isletme" }, "areaServed": "Karadeniz Ereğli", "description": "Bitkisel esansiyel yağlarla yapılan, kokusuyla da rahatlatan masaj." } }
         ]
       }
     },
@@ -130,7 +144,9 @@
       "isPartOf": { "@id": "https://gulterapi.com.tr/#site" },
       "about": { "@id": "https://gulterapi.com.tr/#isletme" },
       "inLanguage": "tr-TR",
-      "dateModified": "2026-12-18"
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-21",
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://gulterapi.com.tr/img/og-gul-terapi.jpg", "width": 1200, "height": 630 }
     },
     {
       "@type": "FAQPage",
@@ -392,6 +408,7 @@
     <p class="footer-legal">
       <a href="/gizlilik.html">Gizlilik ve çerezler</a>
       <button type="button" class="link-btn" data-consent-open>Çerez tercihleri</button>
+      <span>Bilgiler son güncellendi: <time datetime="2026-12-21">21 Aralık 2026</time></span>
       <span>© 2026 Gül Terapi</span>
     </p>
   </div>
