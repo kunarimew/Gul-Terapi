@@ -38,5 +38,5 @@ Fiyatlar masaj türüne göre değişir ve sitede yayımlanmaz; güncel fiyat Wh
 
 ## Sayfalar
 
-- [Ana sayfa](https://kunarimew.github.io/Gul-Terapi/): Masaj türleri, ilk randevu süreci, salon fotoğrafları, sık sorulan sorular, adres ve yol tarifi
-- [Gizlilik ve çerezler](https://kunarimew.github.io/Gul-Terapi/gizlilik.html): KVKK aydınlatma metni
+- [Ana sayfa](https://gulterapimasajsalonu.com/): Masaj türleri, ilk randevu süreci, salon fotoğrafları, sık sorulan sorular, adres ve yol tarifi
+- [Gizlilik ve çerezler](https://gulterapimasajsalonu.com/gizlilik.html): KVKK aydınlatma metni

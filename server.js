@@ -1,12 +1,11 @@
 'use strict';
 // GoDaddy Node.js Hosting için sunucu: düz HTML siteyi olduğu gibi yayınlar.
-const fs = require('fs');
 const path = require('path');
 const express = require('express');
 const compression = require('compression');
 
 const app = express();
-const kok = (...p) => path.join(__dirname, ...p);
+const KOK = { root: __dirname };
 
 app.disable('x-powered-by');
 app.use(compression());
@@ -22,14 +21,12 @@ const DOSYALAR = [
 for (const k of KLASORLER) {
   // css ve js her ziyarette yenilik kontrolünden geçer; görsel, font ve video bir gün saklanır.
   const maxAge = k === 'css' || k === 'js' ? 0 : '1d';
-  app.use('/' + k, express.static(kok(k), { index: false, redirect: false, maxAge }));
+  app.use('/' + k, express.static(path.join(__dirname, k), { index: false, redirect: false, maxAge }));
 }
-app.get('/', (req, res) => res.sendFile(kok('index.html')));
-for (const d of DOSYALAR) app.get('/' + d, (req, res) => res.sendFile(kok(d)));
+app.get('/', (req, res) => res.sendFile('index.html', KOK));
+for (const d of DOSYALAR) app.get('/' + d, (req, res) => res.sendFile(d, KOK));
 
-// 404.html GitHub Pages için /Gul-Terapi/ önekli yollar kullanır; burada site kökte olduğu için önek kaldırılır.
-const bulunamadi = fs.readFileSync(kok('404.html'), 'utf8').replaceAll('="/Gul-Terapi/', '="/');
-app.use((req, res) => res.status(404).type('html').send(bulunamadi));
+app.use((req, res) => res.status(404).sendFile('404.html', KOK));
 
 const port = process.env.PORT || 3000;
 app.listen(port, () => console.log('Gül Terapi sitesi çalışıyor, port: ' + port));

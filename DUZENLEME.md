@@ -4,13 +4,13 @@ Site derleme gerektirmeyen düz HTML/CSS/JS'tir. Klasörün içeriğini herhangi
 
 ## Yayına almadan önce yapılacaklar
 
-1. **Yayın adresi:** Site şu an GitHub Pages'te yayında: `https://kunarimew.github.io/Gul-Terapi/` (depo `kunarimew/Gul-Terapi`, `main` dalı; depoya her push birkaç dakika içinde siteye yansır). Sayfalar göreli yol kullanır, `404.html` ise `/Gul-Terapi/` önekli tam yol kullanır.
-   - **Alan adı alınırsa:** Şu dosyalarda `https://kunarimew.github.io/Gul-Terapi/` yerine yeni adresi yazın: `index.html`, `gizlilik.html`, `404.html`, `sitemap.xml`, `robots.txt`, `llms.txt`. `404.html` içindeki `/Gul-Terapi/` öneklerini `/` yapın. GitHub'da Settings > Pages > Custom domain alanına adresi girin.
-   - Pages adresi bir alt klasör olduğu için `robots.txt` arama motorlarınca okunmaz; site haritasını Search Console'a elle gönderin.
+1. **Yayın adresi:** `https://gulterapimasajsalonu.com/`. Site GoDaddy Node.js Hosting için hazırlandı (depo `kunarimew/Gul-Terapi`, `main` dalı). Build komutu `npm run build`, start komutu `npm start`; sunucu dosyası `server.js`.
+   - **Köke yeni bir sayfa ya da dosya eklerseniz** adını `server.js` içindeki `DOSYALAR` listesine de yazın, yoksa açılmaz.
+   - **Alan adı değişirse:** Şu dosyalarda `https://gulterapimasajsalonu.com/` yerine yeni adresi yazın: `index.html`, `gizlilik.html`, `sitemap.xml`, `robots.txt`, `llms.txt`.
 2. **Google Analytics:** `js/analytics.js` dosyasının en üstündeki `G-XXXXXXXXXX` yerine Ölçüm Kimliğini yazın. Kimlik yazılmadan Analytics ve çerez kutusu hiç görünmez.
    - Analytics yalnızca ziyaretçi çerez kutusunda "Kabul et" derse yüklenir (KVKK).
    - Ölçülen tıklamalar: `whatsapp_click`, `phone_click`, `instagram_click`, `directions_click`, `maps_click`, `map_open`. Analytics > Yönetici > Etkinlikler bölümünde `whatsapp_click` ve `phone_click` olaylarını **Önemli etkinlik** olarak işaretleyin.
-3. **Google Search Console:** Siteyi ekleyin ve `https://ALANADI/sitemap.xml` adresini gönderin.
+3. **Google Search Console:** Siteyi ekleyin ve `https://gulterapimasajsalonu.com/sitemap.xml` adresini gönderin.
 4. **Google İşletme Profili:** "Web sitesi" alanına yeni adresi yazın. Profilde şu an web sitesi yok.
 5. **Bing Places:** İşletmeyi Bing Places'e de ekleyin (Google profilinden içe aktarılabiliyor). ChatGPT ve Copilot yerel bilgiyi Bing'den alıyor.
 
