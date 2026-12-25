@@ -124,6 +124,9 @@ html { scrollbar-color: var(--erik) var(--gece); }
 .menu-open { overflow: hidden; }
 .nav a { font: 400 2.3rem/1.15 var(--display); text-decoration: none; padding: 14px 0; border-bottom: 1px solid var(--cizgi-koyu); }
 .nav a.nav-tel { margin-top: auto; border: 0; font: 600 1.1rem var(--sans); color: var(--altin-acik); }
+.nav a.nav-ig { display: flex; align-items: center; gap: 10px; border: 0; padding-top: 4px; font: 600 1.1rem var(--sans); color: var(--ay); }
+.nav-ig svg { width: 22px; height: 22px; flex: none; }
+.header-ig { display: none; }
 
 /* ---------- Giriş ---------- */
 .hero { position: relative; min-height: calc(100svh - var(--header-h)); display: flex; align-items: flex-end; overflow: hidden; background: var(--gece); }
@@ -134,14 +137,17 @@ html { scrollbar-color: var(--erik) var(--gece); }
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(180deg, rgba(26, 14, 29, .35) 0%, rgba(26, 14, 29, .05) 26%, rgba(26, 14, 29, .55) 52%, rgba(26, 14, 29, .96) 80%, var(--gece) 100%);
 }
-.hero-copy { position: relative; padding: 0 var(--pad) 34px; width: 100%; }
+/* üst boşluk: kısa telefon ekranında başlık menüye yapışmasın */
+.hero-copy { position: relative; padding: 72px var(--pad) 34px; width: 100%; }
 .hero h1 { margin-bottom: 18px; }
 .h1-ana { display: block; font-size: clamp(3.1rem, 14vw, 7.4rem); line-height: .96; letter-spacing: -.03em; }
 .h1-ana > span { display: inline-block; }
 .h1-alt { display: flex; align-items: center; gap: 14px; font: 500 1.32rem/1.25 var(--display); letter-spacing: 0; color: var(--altin-acik); margin-top: 20px; }
 .h1-alt::before { content: ""; flex: none; width: 32px; height: 1px; background: var(--altin); }
 .hero-lead { color: var(--ay-soluk); max-width: 38ch; font-size: 1.08rem; margin-bottom: 26px; }
-.hero-actions { display: grid; gap: 10px; }
+.hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.hero-actions .btn { padding-inline: .8em; }
+.hero-actions .btn-gold { grid-column: 1 / -1; }
 .hero-facts { margin: 30px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; padding-top: 22px; border-top: 1px solid var(--cizgi-koyu); }
 .hero-facts div:last-child { grid-column: 1 / -1; }
 .hero-facts dt { font-size: .82rem; color: var(--ay-soluk); margin-bottom: 4px; }
@@ -304,6 +310,7 @@ html { scrollbar-color: var(--erik) var(--gece); }
 /* ---------- Tablet ---------- */
 @media (min-width: 720px) {
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-actions .btn { padding-inline: 1.6em; }
   .hero-facts { grid-template-columns: repeat(3, auto); justify-content: start; gap: 0; }
   .hero-facts div { padding-right: 26px; margin-right: 26px; border-right: 1px solid var(--cizgi-koyu); }
   .hero-facts div:last-child { grid-column: auto; border-right: 0; margin-right: 0; padding-right: 0; }
@@ -325,7 +332,7 @@ html { scrollbar-color: var(--erik) var(--gece); }
   .nav { position: static; height: auto; opacity: 1; visibility: visible; flex-direction: row; background: none; padding: 0; gap: 34px; margin-right: 8px; }
   .nav a { font: 500 .98rem/1 var(--sans); padding: 10px 0; border-bottom: 1px solid transparent; color: var(--ay-soluk); transition: color .3s var(--ease), border-color .3s var(--ease); }
   .nav a:hover { color: var(--ay); border-bottom-color: var(--altin); }
-  .nav a.nav-tel { display: none; }
+  .nav a.nav-tel, .nav a.nav-ig { display: none; }
   .header-tel { display: inline; font-weight: 600; font-size: .98rem; text-decoration: none; color: var(--ay); margin-left: 22px; padding-left: 26px; border-left: 1px solid var(--cizgi-koyu); }
   .header-tel:hover { color: var(--altin-acik); }
   .header-cta { min-height: 46px; padding: 0 20px; font-size: .95rem; }
@@ -410,4 +417,27 @@ html { scrollbar-color: var(--erik) var(--gece); }
   .hero-facts { grid-template-columns: 1fr 1fr; gap: 18px 28px; }
   .hero-facts div { padding-right: 0; margin-right: 0; border-right: 0; }
   .hero-facts div:last-child { grid-column: 1 / -1; }
+}
+
+/* Geniş masaüstü: üst menüde Instagram simgesi */
+@media (min-width: 1100px) {
+  .header-ig { display: grid; place-items: center; width: 44px; height: 44px; margin-right: -22px; color: var(--ay); transition: color .3s var(--ease); }
+  .header-ig svg { width: 22px; height: 22px; }
+  .header-ig:hover { color: var(--altin-acik); }
+}
+
+/* Çok dar telefon (360 px altı): üst menü ve butonlar sıkışmasın */
+@media (max-width: 359px) {
+  .site-header { gap: 8px; }
+  .brand { gap: 8px; }
+  .brand img { width: 36px; height: 36px; }
+  .brand-name { font-size: 1.15rem; }
+  .brand-text, .header-cta { white-space: nowrap; }
+  .header-cta { padding: 0 10px; font-size: .84rem; }
+  .hero-actions { grid-template-columns: 1fr; }
+}
+
+/* Dar masaüstü: WhatsApp üstte tam genişlik, arama ve Instagram altta yan yana */
+@media (min-width: 960px) and (max-width: 1279px) {
+  .hero-actions { display: grid; grid-template-columns: 1fr 1fr; max-width: 460px; }
 }
