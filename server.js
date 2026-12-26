@@ -8,6 +8,13 @@ const app = express();
 const KOK = { root: __dirname };
 
 app.disable('x-powered-by');
+// www'lu adres tek adrese yönlenir: Google aynı siteyi iki kez görmesin.
+app.use((req, res, next) => {
+  if (req.hostname === 'www.gulterapimasajsalonu.com') {
+    return res.redirect(301, 'https://gulterapimasajsalonu.com' + req.originalUrl);
+  }
+  next();
+});
 app.use(compression());
 
 // Yalnızca siteye ait klasörler ve dosyalar açılır; server.js, package.json ve notlar açılmaz.
