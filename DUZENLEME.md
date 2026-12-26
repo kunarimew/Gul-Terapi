@@ -6,6 +6,8 @@ Site derleme gerektirmeyen düz HTML/CSS/JS'tir. Klasörün içeriğini herhangi
 
 1. **Yayın adresi:** `https://gulterapimasajsalonu.com/`. Site GoDaddy Node.js Hosting için hazırlandı (depo `kunarimew/Gul-Terapi`, `main` dalı). Build komutu `npm run build`, start komutu `npm start`; sunucu dosyası `server.js`.
    - **Köke yeni bir sayfa ya da dosya eklerseniz** adını `server.js` içindeki `DOSYALAR` listesine de yazın, yoksa açılmaz.
+   - **Stil:** `css/site.css` düzenlenir; sunucu onu sayfaların içine kendisi gömer (hız için). `www`'lu adres ana adrese yönlenir.
+   - **Her güncellemeden sonra** GoDaddy panelinde yeni sürümün yayınlandığını kontrol edin.
    - **Alan adı değişirse:** Şu dosyalarda `https://gulterapimasajsalonu.com/` yerine yeni adresi yazın: `index.html`, `gizlilik.html`, `sitemap.xml`, `robots.txt`, `llms.txt`.
 2. **Google Analytics:** `js/analytics.js` dosyasının en üstündeki `G-XXXXXXXXXX` yerine Ölçüm Kimliğini yazın. Kimlik yazılmadan Analytics ve çerez kutusu hiç görünmez.
    - Analytics yalnızca ziyaretçi çerez kutusunda "Kabul et" derse yüklenir (KVKK).

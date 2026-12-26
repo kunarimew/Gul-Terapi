@@ -46,8 +46,8 @@
 
 <link rel="preload" href="fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="video/giris-mobil.webp" media="(max-width: 959px)">
-<link rel="preload" as="image" href="video/giris-dikey.webp" media="(min-width: 960px)">
+<link rel="preload" as="image" href="video/giris-mobil.webp" fetchpriority="high" media="(max-width: 959px)">
+<link rel="preload" as="image" href="video/giris-dikey.webp" fetchpriority="high" media="(min-width: 960px)">
 <link rel="stylesheet" href="css/site.css">
 
 <!-- Google Analytics: kimliği js/analytics.js dosyasının en üstüne yazın -->
@@ -145,7 +145,7 @@
       "about": { "@id": "https://gulterapimasajsalonu.com/#isletme" },
       "inLanguage": "tr-TR",
       "datePublished": "2026-12-15",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-26",
       "primaryImageOfPage": { "@type": "ImageObject", "url": "https://gulterapimasajsalonu.com/img/og-gul-terapi.jpg", "width": 1200, "height": 630 }
     },
     {
@@ -201,10 +201,7 @@
       <video class="hero-video hero-video-lg" data-src="video/giris-dikey.mp4" poster="video/giris-dikey.webp" muted loop playsinline preload="none"></video>
     </div>
     <div class="hero-copy">
-      <h1 id="hero-baslik">
-        <span class="h1-ana"><span>Kendinize</span> <span>bir mola verin.</span></span>
-        <span class="h1-alt">Gül Terapi ve Masaj Salonu, Kdz. Ereğli</span>
-      </h1>
+      <h1 id="hero-baslik"><span class="h1-ana"><span>Kendinize</span> <span>bir mola verin.</span></span> <span class="h1-alt">Gül Terapi ve Masaj Salonu, Kdz. Ereğli</span></h1>
       <p class="hero-lead">Klasik, mix, soft ve aromaterapi masajı. Kadın ve erkek misafirlere, her gün randevuyla.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="https://wa.me/905352516467?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" data-track="whatsapp_click" data-yer="hero">
@@ -239,10 +236,10 @@
       </div>
       <div class="intro-photos">
         <figure class="ph-main">
-          <img src="img/salon/logo-duvar-900.webp" srcset="img/salon/logo-duvar-480.webp 480w, img/salon/logo-duvar-900.webp 900w" sizes="(min-width: 960px) 30vw, 70vw" alt="Gül Terapi bekleme salonundaki ışıklı tabela" width="900" height="1600" loading="lazy">
+          <img src="img/salon/logo-duvar-900.webp" srcset="img/salon/logo-duvar-480.webp 480w, img/salon/logo-duvar-640.webp 640w, img/salon/logo-duvar-900.webp 900w" sizes="(min-width: 960px) 30vw, 70vw" alt="Gül Terapi bekleme salonundaki ışıklı tabela" width="900" height="1600" loading="lazy">
         </figure>
         <figure class="ph-small">
-          <img src="img/salon/masa-gul-900.webp" srcset="img/salon/masa-gul-480.webp 480w, img/salon/masa-gul-900.webp 900w" sizes="(min-width: 960px) 18vw, 44vw" alt="Gül yapraklarıyla seansa hazırlanmış masaj masası" width="900" height="1600" loading="lazy">
+          <img src="img/salon/masa-gul-900.webp" srcset="img/salon/masa-gul-340.webp 340w, img/salon/masa-gul-480.webp 480w, img/salon/masa-gul-900.webp 900w" sizes="(min-width: 960px) 18vw, 44vw" alt="Gül yapraklarıyla seansa hazırlanmış masaj masası" width="900" height="1600" loading="lazy">
         </figure>
       </div>
     </div>
@@ -321,11 +318,11 @@
       <p>Bekleme salonumuz, masaj odamız ve seans öncesi hazırlık. Sizi karşılayacak oda tam olarak bu.</p>
     </div>
     <div class="gallery-track" tabindex="0" aria-label="Salon fotoğrafları, yatay kaydırılır">
-      <figure><img src="img/salon/bekleme-900.webp" srcset="img/salon/bekleme-480.webp 480w, img/salon/bekleme-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Bekleme salonu, koltuklar ve ışıklı Gül Terapi logosu" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Bekleme salonu</figcaption></figure>
-      <figure><img src="img/salon/masaj-odasi-900.webp" srcset="img/salon/masaj-odasi-480.webp 480w, img/salon/masaj-odasi-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Gül Terapi masaj odası" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Masaj odası</figcaption></figure>
-      <figure><img src="img/salon/mumlar-900.webp" srcset="img/salon/mumlar-480.webp 480w, img/salon/mumlar-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Seans öncesi yakılan mumlar ve tütsü" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Mum ışığı</figcaption></figure>
-      <figure><img src="img/salon/sirt-masaji-900.webp" alt="Gül Terapi'de sırt masajı" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Sırt masajı</figcaption></figure>
-      <figure><img src="img/salon/sehpa-900.webp" srcset="img/salon/sehpa-480.webp 480w, img/salon/sehpa-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Bekleme salonundaki sehpa" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Seans öncesi</figcaption></figure>
+      <figure><img src="img/salon/bekleme-900.webp" srcset="img/salon/bekleme-480.webp 480w, img/salon/bekleme-640.webp 640w, img/salon/bekleme-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Bekleme salonu, koltuklar ve ışıklı Gül Terapi logosu" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Bekleme salonu</figcaption></figure>
+      <figure><img src="img/salon/masaj-odasi-900.webp" srcset="img/salon/masaj-odasi-480.webp 480w, img/salon/masaj-odasi-640.webp 640w, img/salon/masaj-odasi-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Gül Terapi masaj odası" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Masaj odası</figcaption></figure>
+      <figure><img src="img/salon/mumlar-900.webp" srcset="img/salon/mumlar-480.webp 480w, img/salon/mumlar-640.webp 640w, img/salon/mumlar-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Seans öncesi yakılan mumlar ve tütsü" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Mum ışığı</figcaption></figure>
+      <figure><img src="img/salon/sirt-masaji-900.webp" srcset="img/salon/sirt-masaji-480.webp 480w, img/salon/sirt-masaji-640.webp 640w, img/salon/sirt-masaji-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Gül Terapi'de sırt masajı" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Sırt masajı</figcaption></figure>
+      <figure><img src="img/salon/sehpa-900.webp" srcset="img/salon/sehpa-480.webp 480w, img/salon/sehpa-640.webp 640w, img/salon/sehpa-900.webp 900w" sizes="(min-width: 960px) 360px, 70vw" alt="Bekleme salonundaki sehpa" width="900" height="1600" loading="lazy" draggable="false"><figcaption>Seans öncesi</figcaption></figure>
       <a class="gallery-insta" href="https://www.instagram.com/gulterapivespa/" target="_blank" rel="noopener" data-track="instagram_click" data-yer="galeri">
         <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-ig"/></svg>
         <span class="gi-title">Daha fazlası Instagram'da</span>
